@@ -2,7 +2,7 @@
 
 To change the default settings, pass in an instance of HttpCacheHandlerSettings when you create the HttpCacheHandler instance.
 
-#### EnableConditionalPut 
+##### EnableConditionalPut 
  When true, IfMatch and IfUnmodifiedSince headers will be added to PUT requests if the related response was previously cached.  Default = true;
 
 - EnableConditionalPatch 
