@@ -4,8 +4,7 @@ To temporarily override the cache for a request (ie to explicitly ask for an unc
 
 For example:
 
-            // explicitly ask for uncached responses
-            HttpRequestMessage request = new HttpRequestMessage();
+    HttpRequestMessage request = new HttpRequestMessage();
             request.Headers.CacheControl = new CacheControlHeaderValue()
             {
                 NoCache = true                
