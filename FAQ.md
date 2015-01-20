@@ -5,13 +5,13 @@ To temporarily override the cache for a request (ie to explicitly ask for an unc
 For example:
 
 ```csharp
-    HttpRequestMessage request = new HttpRequestMessage();
-    request.Headers.CacheControl = new CacheControlHeaderValue()
-    {
-        NoCache = true                
-    };
-    request.Method = HttpMethod.Get;
-    request.RequestUri = new Uri("youruritoyourresource", UriKind.Relative);
-            
-    HttpResponseMessage response = await client.SendAsync(request);
+HttpRequestMessage request = new HttpRequestMessage();
+request.Headers.CacheControl = new CacheControlHeaderValue()
+{
+    NoCache = true                
+};
+request.Method = HttpMethod.Get;
+request.RequestUri = new Uri("youruritoyourresource", UriKind.Relative);
+        
+HttpResponseMessage response = await client.SendAsync(request);
 ```
