@@ -12,5 +12,5 @@ For example:
     request.Method = HttpMethod.Get;
     request.RequestUri = new Uri("youruritoyourresource", UriKind.Relative);
             
-   HttpResponseMessage response = await client.SendAsync(request);
+    HttpResponseMessage response = await client.SendAsync(request);
 
